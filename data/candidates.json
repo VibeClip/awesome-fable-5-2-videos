@@ -665,7 +665,7 @@
       },
       "status": "held-insufficient-workflow-evidence",
       "reason": "Creator-posted trailer for CRATEFALL, a playable browser MMO. The creator credits Fable 5.2 and Opus agents for game development and Opus for the trailer. The trailer shows the game from a mixed-model workflow. Preview reuse basis remains unconfirmed.",
-      "checked_at": "2026-11-28T18:38:48.854787+00:00",
+      "checked_at": "2026-11-28T21:39:52.644141+00:00",
       "published_at": "2026-11-26T18:16:07+00:00",
       "native_media_id": "2126016139146702848",
       "engagement_snapshots": [
@@ -682,6 +682,13 @@
           "likes": 5,
           "reposts": 0,
           "replies": 2
+        },
+        {
+          "observed_at": "2026-11-28T21:39:52.644141+00:00",
+          "views": 397,
+          "likes": 5,
+          "reposts": 0,
+          "replies": 2
         }
       ]
     },
@@ -693,7 +700,7 @@
       },
       "status": "held-insufficient-workflow-evidence",
       "reason": "Creator-posted Unreal Engine 5.9 MMORPG world showcase with mounted travel, a city and cliffs. The creator credits Fable 5.2 for building the world, Opus 5.5 for helper tasks, ChatGPT for second opinions and Tripo for 119 models. The creator links a longer video. Preview reuse basis remains unconfirmed.",
-      "checked_at": "2026-11-28T18:38:49.333992+00:00",
+      "checked_at": "2026-11-28T21:39:53.140527+00:00",
       "published_at": "2026-11-27T13:30:00+00:00",
       "native_media_id": "2126285702489059328",
       "engagement_snapshots": [
@@ -710,6 +717,13 @@
           "likes": 624,
           "reposts": 37,
           "replies": 106
+        },
+        {
+          "observed_at": "2026-11-28T21:39:53.140527+00:00",
+          "views": 146030,
+          "likes": 633,
+          "reposts": 37,
+          "replies": 112
         }
       ]
     }
