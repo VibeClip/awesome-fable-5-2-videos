@@ -714,7 +714,7 @@
       },
       "status": "held-insufficient-workflow-evidence",
       "reason": "Creator-posted Unreal Engine 5.9 MMORPG world showcase with mounted travel, a city and cliffs. The creator credits Fable 5.2 for building the world, Opus 5.5 for helper tasks, ChatGPT for second opinions and Tripo for 119 models. The creator links a longer video. Preview reuse basis remains unconfirmed.",
-      "checked_at": "2026-11-29T03:45:54.728271+00:00",
+      "checked_at": "2026-11-29T06:47:36.248807+00:00",
       "published_at": "2026-11-27T13:30:00+00:00",
       "native_media_id": "2126285702489059328",
       "engagement_snapshots": [
@@ -752,6 +752,34 @@
           "likes": 649,
           "reposts": 37,
           "replies": 125
+        },
+        {
+          "observed_at": "2026-11-29T06:47:36.248807+00:00",
+          "views": 173260,
+          "likes": 651,
+          "reposts": 37,
+          "replies": 126
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/Stefan_3D_AI/status/2125603959650078957",
+      "creator": {
+        "name": "Stefan_3D_AI",
+        "url": "https://x.com/Stefan_3D_AI"
+      },
+      "status": "held-insufficient-workflow-evidence",
+      "reason": "Creator-posted comparison of two playable game builds in Unreal Engine 5.9, progressing from a character and car to a playable environment. The creator identifies the two builds as GPT-6.2 Astra and Claude Fable 5.2 and links the full comparison. The clip needs attribution at excerpt level and a documented basis for preview reuse before gallery inclusion.",
+      "checked_at": "2026-11-29T06:47:36.754351+00:00",
+      "published_at": "2026-11-25T14:54:10+00:00",
+      "native_media_id": "2125601537171107840",
+      "engagement_snapshots": [
+        {
+          "observed_at": "2026-11-29T06:47:36.754351+00:00",
+          "views": 5495,
+          "likes": 76,
+          "reposts": 2,
+          "replies": 14
         }
       ]
     }
