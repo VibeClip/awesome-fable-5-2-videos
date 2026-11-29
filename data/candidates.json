@@ -805,7 +805,7 @@
       },
       "status": "held-insufficient-workflow-evidence",
       "reason": "Creator-posted comparison of two playable game builds in Unreal Engine 5.9, progressing from a character and car to a playable environment. The creator identifies the two builds as GPT-6.2 Astra and Claude Fable 5.2 and links the full comparison. The clip needs attribution at excerpt level and a documented basis for preview reuse before gallery inclusion.",
-      "checked_at": "2026-11-29T12:49:09.917607+00:00",
+      "checked_at": "2026-11-29T18:49:53.872770+00:00",
       "published_at": "2026-11-25T14:54:10+00:00",
       "native_media_id": "2125601537171107840",
       "engagement_snapshots": [
@@ -829,6 +829,13 @@
           "likes": 77,
           "reposts": 2,
           "replies": 14
+        },
+        {
+          "observed_at": "2026-11-29T18:49:53.872770+00:00",
+          "views": 5547,
+          "likes": 77,
+          "reposts": 2,
+          "replies": 14
         }
       ]
     },
@@ -840,13 +847,20 @@
       },
       "status": "held-insufficient-workflow-evidence",
       "reason": "Creator-posted gameplay attachment for MAAD MAXXING. The creator credits Fable 5.2 for the code, names Three.js and WebGPU, and credits ElevenLabs for audio. The first three stages were playable at posting. Preview reuse basis remains unconfirmed.",
-      "checked_at": "2026-11-29T15:47:44.115425+00:00",
+      "checked_at": "2026-11-29T18:49:54.271448+00:00",
       "published_at": "2026-11-11T19:29:28+00:00",
       "native_media_id": "2120599444978626560",
       "engagement_snapshots": [
         {
           "observed_at": "2026-11-29T15:47:44.115425+00:00",
           "views": 123016,
+          "likes": 250,
+          "reposts": 23,
+          "replies": 65
+        },
+        {
+          "observed_at": "2026-11-29T18:49:54.271448+00:00",
+          "views": 123018,
           "likes": 250,
           "reposts": 23,
           "replies": 65
