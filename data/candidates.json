@@ -908,6 +908,27 @@
           "replies": 65
         }
       ]
+    },
+    {
+      "source_url": "https://x.com/Stefan_3D_AI/status/2127032329432699066",
+      "creator": {
+        "name": "Stefan_3D_AI",
+        "url": "https://x.com/Stefan_3D_AI"
+      },
+      "status": "held-insufficient-workflow-evidence",
+      "reason": "Creator-posted incremental game demo set on a Windows XP-style hill, escalating from pulling individual blades of grass to increasingly large tools. The creator credits Fable 5.2 and Claude Code for the Unity build and Tripo P2.0 for the 3D models. Preview reuse basis remains unconfirmed.",
+      "checked_at": "2026-11-30T15:00:03.614779+00:00",
+      "published_at": "2026-11-29T13:30:00+00:00",
+      "native_media_id": "2127014209078833152",
+      "engagement_snapshots": [
+        {
+          "observed_at": "2026-11-30T15:00:03.614779+00:00",
+          "views": 15024,
+          "likes": 204,
+          "reposts": 8,
+          "replies": 19
+        }
+      ]
     }
   ]
 }
