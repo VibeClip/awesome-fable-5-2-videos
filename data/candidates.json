@@ -728,7 +728,7 @@
       },
       "status": "held-insufficient-workflow-evidence",
       "reason": "Creator-posted Unreal Engine 5.9 MMORPG world showcase with mounted travel, a city and cliffs. The creator credits Fable 5.2 for building the world, Opus 5.5 for helper tasks, ChatGPT for second opinions and Tripo for 119 models. The creator links a longer video. Preview reuse basis remains unconfirmed.",
-      "checked_at": "2026-11-30T09:00:12.722517+00:00",
+      "checked_at": "2026-11-30T11:53:02.548775+00:00",
       "published_at": "2026-11-27T13:30:00+00:00",
       "native_media_id": "2126285702489059328",
       "engagement_snapshots": [
@@ -801,6 +801,13 @@
           "likes": 658,
           "reposts": 38,
           "replies": 126
+        },
+        {
+          "observed_at": "2026-11-30T11:53:02.548775+00:00",
+          "views": 186275,
+          "likes": 658,
+          "reposts": 38,
+          "replies": 126
         }
       ]
     },
@@ -812,7 +819,7 @@
       },
       "status": "held-insufficient-workflow-evidence",
       "reason": "Creator-posted comparison of two playable game builds in Unreal Engine 5.9, progressing from a character and car to a playable environment. The creator identifies the two builds as GPT-6.2 Astra and Claude Fable 5.2 and links the full comparison. The clip needs attribution at excerpt level and a documented basis for preview reuse before gallery inclusion.",
-      "checked_at": "2026-11-30T09:00:13.208226+00:00",
+      "checked_at": "2026-11-30T11:53:03.497137+00:00",
       "published_at": "2026-11-25T14:54:10+00:00",
       "native_media_id": "2125601537171107840",
       "engagement_snapshots": [
@@ -850,6 +857,13 @@
           "likes": 77,
           "reposts": 2,
           "replies": 14
+        },
+        {
+          "observed_at": "2026-11-30T11:53:03.497137+00:00",
+          "views": 5607,
+          "likes": 77,
+          "reposts": 2,
+          "replies": 14
         }
       ]
     },
@@ -861,7 +875,7 @@
       },
       "status": "held-insufficient-workflow-evidence",
       "reason": "Creator-posted gameplay attachment for MAAD MAXXING. The creator credits Fable 5.2 for the code, names Three.js and WebGPU, and credits ElevenLabs for audio. The first three stages were playable at posting. Preview reuse basis remains unconfirmed.",
-      "checked_at": "2026-11-30T09:00:13.764605+00:00",
+      "checked_at": "2026-11-30T11:53:03.997424+00:00",
       "published_at": "2026-11-11T19:29:28+00:00",
       "native_media_id": "2120599444978626560",
       "engagement_snapshots": [
@@ -882,6 +896,13 @@
         {
           "observed_at": "2026-11-30T09:00:13.764605+00:00",
           "views": 123036,
+          "likes": 250,
+          "reposts": 23,
+          "replies": 65
+        },
+        {
+          "observed_at": "2026-11-30T11:53:03.997424+00:00",
+          "views": 123039,
           "likes": 250,
           "reposts": 23,
           "replies": 65
