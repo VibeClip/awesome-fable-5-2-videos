@@ -957,6 +957,27 @@
           "replies": 23
         }
       ]
+    },
+    {
+      "source_url": "https://x.com/nakazakifam/status/2126966477441929257",
+      "creator": {
+        "name": "nakazakifam",
+        "url": "https://x.com/nakazakifam"
+      },
+      "status": "held-insufficient-workflow-evidence",
+      "reason": "Creator-shot autumn walk in Germany with a composited anime reporter, followed by a breakdown. Camera tracking, occlusion layers and perspective-matched ground text integrate the character and graphics. The creator lists Opus 5.5 and Fable 5.2 in Claude Code, GPT Image for the character, and Gemini TTS and FFmpeg in the workflow. Individual model contributions and preview reuse rights, including for the credited audio, remain unconfirmed.",
+      "checked_at": "2026-12-01T19:14:43.992765+00:00",
+      "published_at": "2026-11-29T09:08:20+00:00",
+      "native_media_id": "2126965869196570624",
+      "engagement_snapshots": [
+        {
+          "observed_at": "2026-12-01T19:14:43.992765+00:00",
+          "views": 34298,
+          "likes": 454,
+          "reposts": 50,
+          "replies": 12
+        }
+      ]
     }
   ]
 }
