@@ -1113,13 +1113,20 @@
       },
       "status": "held-insufficient-workflow-evidence",
       "reason": "Creator-posted 45-second papercraft-style Rio de Janeiro scene. Layered hills, Selarón staircase tiles and lit windows give the code-built city a miniature-set look. The creator credits Claude Fable 5.2 and Three.js and says the scene uses no generated imagery. Preview reuse basis remains unconfirmed.",
-      "checked_at": "2026-12-02T19:16:16.568223+00:00",
+      "checked_at": "2026-12-02T22:16:04.162943+00:00",
       "published_at": "2026-11-28T14:53:12+00:00",
       "native_media_id": "2126690775140290560",
       "engagement_snapshots": [
         {
           "observed_at": "2026-12-02T19:16:16.568223+00:00",
           "views": 43307,
+          "likes": 855,
+          "reposts": 45,
+          "replies": 21
+        },
+        {
+          "observed_at": "2026-12-02T22:16:04.162943+00:00",
+          "views": 43349,
           "likes": 855,
           "reposts": 45,
           "replies": 21
