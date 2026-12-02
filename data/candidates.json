@@ -1020,6 +1020,27 @@
           "replies": 12
         }
       ]
+    },
+    {
+      "source_url": "https://x.com/nakazakifam/status/2127657602318270867",
+      "creator": {
+        "name": "nakazakifam",
+        "url": "https://x.com/nakazakifam"
+      },
+      "status": "held-insufficient-workflow-evidence",
+      "reason": "Creator-posted three-character comedy that turns budget cuts into visible gags by stripping in-between frames, backgrounds and color. The creator credits both Fable 5.2 and Opus 5.5 in Claude Code and lists GPT Image and separate audio tools. The individual model roles and preview reuse basis remain unconfirmed.",
+      "checked_at": "2026-12-02T04:29:23.255083+00:00",
+      "published_at": "2026-12-01T06:54:37+00:00",
+      "native_media_id": "2127656828007854080",
+      "engagement_snapshots": [
+        {
+          "observed_at": "2026-12-02T04:29:23.255083+00:00",
+          "views": 63616,
+          "likes": 837,
+          "reposts": 87,
+          "replies": 17
+        }
+      ]
     }
   ]
 }
