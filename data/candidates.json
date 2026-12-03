@@ -1071,7 +1071,7 @@
       },
       "status": "held-insufficient-workflow-evidence",
       "reason": "Creator-posted three-character comedy that turns budget cuts into visible gags by stripping in-between frames, backgrounds and color. The creator credits both Fable 5.2 and Opus 5.5 in Claude Code and lists GPT Image and separate audio tools. The individual model roles and preview reuse basis remain unconfirmed.",
-      "checked_at": "2026-12-02T16:19:33.621732+00:00",
+      "checked_at": "2026-12-03T01:17:56.154729+00:00",
       "published_at": "2026-12-01T06:54:37+00:00",
       "native_media_id": "2127656828007854080",
       "engagement_snapshots": [
@@ -1102,6 +1102,13 @@
           "likes": 973,
           "reposts": 100,
           "replies": 19
+        },
+        {
+          "observed_at": "2026-12-03T01:17:56.154729+00:00",
+          "views": 79680,
+          "likes": 997,
+          "reposts": 104,
+          "replies": 22
         }
       ]
     },
@@ -1113,7 +1120,7 @@
       },
       "status": "held-insufficient-workflow-evidence",
       "reason": "Creator-posted 45-second papercraft-style Rio de Janeiro scene. Layered hills, Selarón staircase tiles and lit windows give the code-built city a miniature-set look. The creator credits Claude Fable 5.2 and Three.js and says the scene uses no generated imagery. Preview reuse basis remains unconfirmed.",
-      "checked_at": "2026-12-02T22:16:04.162943+00:00",
+      "checked_at": "2026-12-03T01:17:56.667908+00:00",
       "published_at": "2026-11-28T14:53:12+00:00",
       "native_media_id": "2126690775140290560",
       "engagement_snapshots": [
@@ -1127,6 +1134,13 @@
         {
           "observed_at": "2026-12-02T22:16:04.162943+00:00",
           "views": 43349,
+          "likes": 855,
+          "reposts": 45,
+          "replies": 21
+        },
+        {
+          "observed_at": "2026-12-03T01:17:56.667908+00:00",
+          "views": 43385,
           "likes": 855,
           "reposts": 45,
           "replies": 21
